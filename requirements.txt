@@ -1,0 +1,15 @@
+torch
+torchvision
+torchaudio
+accelerate
+transformers==4.57.1
+datasets
+evaluate
+rouge_score
+faiss-cpu
+sentence-transformers
+pydantic
+pandas
+requests
+tqdm
+jupyter

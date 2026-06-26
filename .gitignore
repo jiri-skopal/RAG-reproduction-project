@@ -1,0 +1,22 @@
+# Data and model artifacts (too large for git)
+data/
+*.faiss
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+_pdf_extract.txt
